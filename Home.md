@@ -4,4 +4,4 @@
 ***
 День второй: [(ﾉ◕ヮ◕)ﾉ](https://github.com/ndkator/github.io/wiki/day2).
 ***
-День третий: [(̿▀̿ ̿Ĺ̯̿̿▀̿ ̿)̄ ](https://github.com/ndkator/github.io/wiki/day2).
+День третий: [(̿▀̿ ̿Ĺ̯̿̿▀̿ ̿)̄ ](https://github.com/ndkator/github.io/wiki/day3).
