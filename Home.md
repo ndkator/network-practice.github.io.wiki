@@ -3,3 +3,5 @@
 День первый: [ つ ◕_◕ ༽つ](https://github.com/ndkator/github.io/wiki/day1).
 ***
 День второй: [(ﾉ◕ヮ◕)ﾉ](https://github.com/ndkator/github.io/wiki/day2).
+***
+День третий: [(̿▀̿ ̿Ĺ̯̿̿▀̿ ̿)̄ ](https://github.com/ndkator/github.io/wiki/day2).
