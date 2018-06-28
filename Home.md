@@ -1,10 +1,19 @@
 # Дневник практиканта.
-![meow!](https://78.media.tumblr.com/4e319e9cf537039a6a051cb00ff90478/tumblr_payaffqwc31rpcmy2o1_1280.png)
+![meow!](https://78.media.tumblr.com/32f654951a3263cb3558bea1192d92f1/tumblr_payaffqwc31rpcmy2o8_r1_500.jpg)
 
-День первый: [ つ ◕_◕ ༽つ](https://github.com/ndkator/github.io/wiki/day1).
+* **Студент:** Королецкий П.В.
 
-День второй: [(ﾉ◕ヮ◕)ﾉ](https://github.com/ndkator/github.io/wiki/day2).
-
-День третий: [(̿▀̿ ̿Ĺ̯̿̿▀̿ ̿)̄ ](https://github.com/ndkator/github.io/wiki/day3).
+* **Группа:** ИДБ-15-12
+* **Научный руководитель:** Левин М.В.
+* **Тема ВКР:** Методы и средства аутентификации, авторизации и аудита при проектировании беспроводных ЛВС
+* **Материалы для изучения:** набор стандартов IEEE 802.11, В. Олифер, Н. Олифер «Компьютерные сети. Принципы, технологии, протоколы», серия статей о современном положении дел Wi-Fi на Habrahabr
+* **Ответственные за формирование практических задач:** Левин М.В., Овчинников П.Е.
+* **Ожидания от практики:** выполнение задачи радиообследования зоны покрытия сети стандарта Wi-Fi в Университете, написание качественной НИР
 ***
-День четвёртый: [ᕕ( ᐛ )ᕗ](https://github.com/ndkator/github.io/wiki/day4).
+День первый: [ つ ◕_◕ ༽つ](https://github.com/ndkator/github.io/wiki/day1)
+
+День второй: [(ﾉ◕ヮ◕)ﾉ](https://github.com/ndkator/github.io/wiki/day2)
+
+День третий: [(̿▀̿ ̿Ĺ̯̿̿▀̿ ̿)̄ ](https://github.com/ndkator/github.io/wiki/day3)
+
+День четвёртый: [ᕕ( ᐛ )ᕗ](https://github.com/ndkator/github.io/wiki/day4)
