@@ -7,4 +7,4 @@
 
 День третий: [(̿▀̿ ̿Ĺ̯̿̿▀̿ ̿)̄ ](https://github.com/ndkator/github.io/wiki/day3).
 ***
-День четвёртый: [ᕕ( ᐛ )ᕗ](https://github.com/ndkator/github.io/wiki/day3).
+День четвёртый: [ᕕ( ᐛ )ᕗ](https://github.com/ndkator/github.io/wiki/day4).
