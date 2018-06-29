@@ -18,4 +18,4 @@
 
 День четвёртый: [ᕕ( ᐛ )ᕗ](https://github.com/ndkator/github.io/wiki/day4)
 
-День пятый: [✧ʕ̢̣̣̣̣̩̩̩̩·͡˔·ོɁ̡̣̣̣̣̩̩̩̩✧](https://github.com/ndkator/github.io/wiki/day4)
+День пятый: [✧ʕ̢̣̣̣̣̩̩̩̩·͡˔·ོɁ̡̣̣̣̣̩̩̩̩✧](https://github.com/ndkator/github.io/wiki/day5)
