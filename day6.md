@@ -1,4 +1,7 @@
+# (☞ﾟヮﾟ)☞
+
 2 июля.
+
 Казалось бы, как должно начинаться утро понедельника, [после](https://tjournal.ru/73029-reportazh-iz-socsetey-prazdnovanie-pobedy-rossii-nad-ispaniey) [такого](https://tjournal.ru/73023-sbornaya-rossii-vyigrala-u-ispanii-v-pley-off-chm-2018) [воскресенья](https://tjournal.ru/73024-rezonans-pobeda-sbornoy-rossii-v-1-8-finala-chm-2018)?
 
 ![Вы угадали!](https://stream.com.ru/wp-content/uploads/2015/12/sindrom.jpg)
