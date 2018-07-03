@@ -21,3 +21,5 @@
 День пятый: [✧ʕ̢̣̣̣̣̩̩̩̩·͡˔·ོɁ̡̣̣̣̣̩̩̩̩✧](https://github.com/ndkator/github.io/wiki/day5)
 
 День шестой: [(⊙_☉)](https://github.com/ndkator/github.io/wiki/day6)
+
+День седьмой: [┌། ≖ Ĺ̯ ≖ །┐](https://github.com/ndkator/github.io/wiki/day7)
