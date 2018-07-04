@@ -17,18 +17,12 @@
 * **Четвёртая (заключительная) неделя (16.07-22.07):** решение задач ЦИУ, подготовка теории и оформление отчёта по НИР
 
 ***
-День первый: [ つ ◕_◕ ༽つ](https://github.com/ndkator/github.io/wiki/day1)
-
-День второй: [(ﾉ◕ヮ◕)ﾉ](https://github.com/ndkator/github.io/wiki/day2)
-
-День третий: [(̿▀̿ ̿Ĺ̯̿̿▀̿ ̿)̄ ](https://github.com/ndkator/github.io/wiki/day3)
-
-День четвёртый: [ᕕ( ᐛ )ᕗ](https://github.com/ndkator/github.io/wiki/day4)
-
-День пятый: [✧ʕ̢̣̣̣̣̩̩̩̩·͡˔·ོɁ̡̣̣̣̣̩̩̩̩✧](https://github.com/ndkator/github.io/wiki/day5)
-
-День шестой: [(⊙_☉)](https://github.com/ndkator/github.io/wiki/day6)
-
-День седьмой: [┌། ≖ Ĺ̯ ≖ །┐](https://github.com/ndkator/github.io/wiki/day7)
-
-День восьмой: [ヽ〳 ՞ ᗜ ՞ 〵ง](https://github.com/ndkator/github.io/wiki/day8)
+![](https://78.media.tumblr.com/6d305c6739d774e418d554be09bbcea3/tumblr_pbcs1aalP21rpcmy2o6_r1_500.jpg)
+* **День первый:** [ つ ◕_◕ ༽つ](https://github.com/ndkator/github.io/wiki/day1)
+* **День второй:** [(ﾉ◕ヮ◕)ﾉ](https://github.com/ndkator/github.io/wiki/day2)
+* **День третий:** [(̿▀̿ ̿Ĺ̯̿̿▀̿ ̿)̄ ](https://github.com/ndkator/github.io/wiki/day3)
+* **День четвёртый:** [ᕕ( ᐛ )ᕗ](https://github.com/ndkator/github.io/wiki/day4)
+* **День пятый:** [✧ʕ̢̣̣̣̣̩̩̩̩·͡˔·ོɁ̡̣̣̣̣̩̩̩̩✧](https://github.com/ndkator/github.io/wiki/day5)
+* **День шестой:** [(⊙_☉)](https://github.com/ndkator/github.io/wiki/day6)
+* **День седьмой:** [┌། ≖ Ĺ̯ ≖ །┐](https://github.com/ndkator/github.io/wiki/day7)
+* **День восьмой:** [ヽ〳 ՞ ᗜ ՞ 〵ง](https://github.com/ndkator/github.io/wiki/day8)
