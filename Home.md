@@ -24,4 +24,4 @@
 
 День седьмой: [┌། ≖ Ĺ̯ ≖ །┐](https://github.com/ndkator/github.io/wiki/day7)
 
-День восьмой: [┌། ≖ Ĺ̯ ≖ །┐](https://github.com/ndkator/github.io/wiki/day8)
+День восьмой: [ヽ〳 ՞ ᗜ ՞ 〵ง](https://github.com/ndkator/github.io/wiki/day8)
