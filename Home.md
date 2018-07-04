@@ -18,11 +18,13 @@
 
 ***
 ![](https://78.media.tumblr.com/6d305c6739d774e418d554be09bbcea3/tumblr_pbcs1aalP21rpcmy2o6_r1_500.jpg)
-* **День первый:** [ つ ◕_◕ ༽つ](https://github.com/ndkator/github.io/wiki/day1)
-* **День второй:** [(ﾉ◕ヮ◕)ﾉ](https://github.com/ndkator/github.io/wiki/day2)
-* **День третий:** [(̿▀̿ ̿Ĺ̯̿̿▀̿ ̿)̄ ](https://github.com/ndkator/github.io/wiki/day3)
-* **День четвёртый:** [ᕕ( ᐛ )ᕗ](https://github.com/ndkator/github.io/wiki/day4)
-* **День пятый:** [✧ʕ̢̣̣̣̣̩̩̩̩·͡˔·ོɁ̡̣̣̣̣̩̩̩̩✧](https://github.com/ndkator/github.io/wiki/day5)
-* **День шестой:** [(⊙_☉)](https://github.com/ndkator/github.io/wiki/day6)
-* **День седьмой:** [┌། ≖ Ĺ̯ ≖ །┐](https://github.com/ndkator/github.io/wiki/day7)
-* **День восьмой:** [ヽ〳 ՞ ᗜ ՞ 〵ง](https://github.com/ndkator/github.io/wiki/day8)
+## Первая неделя
+* **День первый (25.06):** [ つ ◕_◕ ༽つ](https://github.com/ndkator/github.io/wiki/day1)
+* **День второй (26.06):** [(ﾉ◕ヮ◕)ﾉ](https://github.com/ndkator/github.io/wiki/day2)
+* **День третий (27.06):** [(̿▀̿ ̿Ĺ̯̿̿▀̿ ̿)̄ ](https://github.com/ndkator/github.io/wiki/day3)
+* **День четвёртый (28.06):** [ᕕ( ᐛ )ᕗ](https://github.com/ndkator/github.io/wiki/day4)
+* **День пятый (29.06):** [✧ʕ̢̣̣̣̣̩̩̩̩·͡˔·ོɁ̡̣̣̣̣̩̩̩̩✧](https://github.com/ndkator/github.io/wiki/day5)
+## Вторая неделя
+* **День шестой (02.07):** [(⊙_☉)](https://github.com/ndkator/github.io/wiki/day6)
+* **День седьмой (03.07):** [┌། ≖ Ĺ̯ ≖ །┐](https://github.com/ndkator/github.io/wiki/day7)
+* **День восьмой (04.07):** [ヽ〳 ՞ ᗜ ՞ 〵ง](https://github.com/ndkator/github.io/wiki/day8)
