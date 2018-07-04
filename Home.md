@@ -23,3 +23,5 @@
 День шестой: [(⊙_☉)](https://github.com/ndkator/github.io/wiki/day6)
 
 День седьмой: [┌། ≖ Ĺ̯ ≖ །┐](https://github.com/ndkator/github.io/wiki/day7)
+
+День восьмой: [┌། ≖ Ĺ̯ ≖ །┐](https://github.com/ndkator/github.io/wiki/day8)
