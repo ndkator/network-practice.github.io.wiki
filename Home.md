@@ -29,3 +29,4 @@
 * **День седьмой (03.07):** [┌། ≖ Ĺ̯ ≖ །┐](https://github.com/ndkator/github.io/wiki/day7)
 * **День восьмой (04.07):** [ヽ〳 ՞ ᗜ ՞ 〵ง](https://github.com/ndkator/github.io/wiki/day8)
 * **День девятый (05.07):** [ᕦ╏ ¬ ʖ̯ ¬ ╏ᕤ](https://github.com/ndkator/github.io/wiki/day9)
+* **День десятый (06.07):** [┌[ ◔ ͜ ʖ ◔ ]┐](https://github.com/ndkator/github.io/wiki/day10)
