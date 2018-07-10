@@ -32,3 +32,4 @@
 * **День десятый (06.07):** [┌[ ◔ ͜ ʖ ◔ ]┐](https://github.com/ndkator/ndkator.github.io/wiki/da%D1%83-10)
 ## Третья неделя
 * **День одиннадцатый (09.07):** [∩༼˵☯‿☯˵༽つ¤=[]:::::>](https://github.com/ndkator/ndkator.github.io/wiki/da%D1%83-11)
+* **День одиннадцатый (10.07):** [ヽ༼◥▶‿◀◤༽ﾉ](https://github.com/ndkator/ndkator.github.io/wiki/da%D1%83-12)
