@@ -35,3 +35,4 @@
 * **День двенадцатый (10.07):** [ヽ༼◥▶‿◀◤༽ﾉ](https://github.com/ndkator/ndkator.github.io/wiki/da%D1%83-12)
 * **День тринадцатый (11.07):** [⋋〳 ￣ ᴥ ￣ 〵⋌](https://github.com/ndkator/ndkator.github.io/wiki/da%D1%83-13)
 * **День четырнадцатый (12.07):** [┗(＾0＾)┓](https://github.com/ndkator/ndkator.github.io/wiki/da%D1%83-14)
+* **День пятнадцатый (13.07):** [┌[ ヘ ‸ ヘ ]┐](https://github.com/ndkator/ndkator.github.io/wiki/da%D1%83-15)
