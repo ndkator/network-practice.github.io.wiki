@@ -38,3 +38,4 @@
 * **День пятнадцатый (13.07):** [┌[ ヘ ‸ ヘ ]┐](https://github.com/ndkator/ndkator.github.io/wiki/da%D1%83-15)
 ## Четвёртая неделя
 * **День шестнадцатый (16.07):** [/╲/╭༼ ◔ □ ◔ ༽╮/╱﻿](https://github.com/ndkator/ndkator.github.io/wiki/da%D1%83-16)
+* **День семнадцатый (17.07):** [║ ⌐ ౪ ⌐ ║﻿](https://github.com/ndkator/ndkator.github.io/wiki/da%D1%83-17)
