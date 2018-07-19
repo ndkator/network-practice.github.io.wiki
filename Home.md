@@ -40,3 +40,4 @@
 * **День шестнадцатый (16.07):** [/╲/╭༼ ◔ □ ◔ ༽╮/╱﻿](https://github.com/ndkator/ndkator.github.io/wiki/da%D1%83-16)
 * **День семнадцатый (17.07):** [║ ⌐ ౪ ⌐ ║﻿](https://github.com/ndkator/ndkator.github.io/wiki/da%D1%83-17)
 * **День восемнадцатый (18.07):** [ᕕ〳 ் (oo) ் 〵╯](https://github.com/ndkator/ndkator.github.io/wiki/da%D1%83-18)
+* **День девятнадцатый (19.07):** [:________:](https://github.com/ndkator/ndkator.github.io/wiki/da%D1%83-19)
